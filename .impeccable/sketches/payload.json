@@ -1,0 +1,246 @@
+{
+ "title": "Choose the new direction for Concept A",
+ "question": "The roll assigned “The report”. Keep it, take Impeccable’s pick, take the category standard, or re-roll.",
+ "options": [
+  {
+   "id": "assigned",
+   "kind": "assigned",
+   "kicker": "THE ROLL",
+   "label": "The report",
+   "lineage": "listed-company annual reports and Swiss-grid corporate publishing",
+   "thesis": "Veola told as a listed company’s report: every claim carries a numbered note to its evidence.",
+   "palette": [
+    "#FFFFFF",
+    "#1F2A44",
+    "#0B6E6C",
+    "#14A8A6",
+    "#E8F6F6"
+   ],
+   "materials": [
+    "uncoated report paper",
+    "full-bleed photo plates",
+    "numbered margin notes"
+   ],
+   "viewport": "Display Light headline with note markers, a margin column of numbered notes, a full-height photo plate as Fig. 1, a contents strip 01 to 05, and Request a sample in the first screen.",
+   "risk": "Reads as a plain brochure if the notes and plates are timid; it depends on large type and generous photography.",
+   "raised": [
+    {
+     "from": "challenger-loteria",
+     "raise": "Every figure and note is numbered and named in the same breath: Fig. 3, ring frames, Purwakarta."
+    },
+    {
+     "from": "challenger-mezzotint",
+     "raise": "The bale-to-cone chapter shows each stage by what it removes, never by what it adds."
+    },
+    {
+     "from": "challenger-pattern",
+     "raise": "Figures carry lettered callouts keyed to the text beside them, like a pattern’s instructions."
+    },
+    {
+     "from": "challenger-daylight",
+     "raise": "One running head travels with the reader through the chapters; nothing else moves on scroll."
+    },
+    {
+     "from": "challenger-phosphor",
+     "raise": "The enquiry form writes a running summary of the request as it is filled in."
+    },
+    {
+     "from": "challenger-hypercard",
+     "raise": "Every note, figure and yarn has its own link, so a buyer can forward exactly what they read."
+    }
+   ],
+   "html": ".impeccable/sketches/assigned.html"
+  },
+  {
+   "id": "model-pick",
+   "kind": "pick",
+   "kicker": "IMPECCABLE’S PICK",
+   "label": "Point paper",
+   "lineage": "weavers’ point-paper drafts and knitting notation",
+   "thesis": "Every fabric drafted on point paper: pick what you make, the draft draws it, and the Veola yarn that fits is named.",
+   "palette": [
+    "#FFFFFF",
+    "#EFEDE8",
+    "#1F2A44",
+    "#0B6E6C",
+    "#7171B2"
+   ],
+   "materials": [
+    "point-paper grid",
+    "drawdown cells",
+    "draft notation"
+   ],
+   "viewport": "Headline and Request a sample on the left; a live draft on the right where six fabrics redraw the drawdown and name the yarn.",
+   "risk": "My own top-ranked idea and the most familiar to textile people; closest to Concept B, which also shows fabric structure.",
+   "html": ".impeccable/sketches/pick.html"
+  },
+  {
+   "id": "challenger-loteria",
+   "kind": "challenger",
+   "catalogId": "vernacular-ephemera-loteria-tabla-night",
+   "label": "Lotería night",
+   "verdict": "declined",
+   "lineage": "numbered lotería cards and tablas",
+   "thesis": "The range as a deck of named, numbered cards.",
+   "palette": [
+    "#E63946",
+    "#F4A261",
+    "#2A9D8F",
+    "#F1FAEE"
+   ],
+   "materials": [
+    "flat carnival colour",
+    "printed card stock"
+   ],
+   "viewport": "A tabla grid of fabrics, each card numbered and named.",
+   "case": "Fuses poorly: yarn buyers do not identify with a parlour game, and a card grid hides the specification.",
+   "kept": "Number and name every figure in the same breath.",
+   "risk": "Reads as novelty for a listed company’s product.",
+   "hero": "https://impeccable.style/worlds/cards/vernacular-ephemera-loteria-tabla-night-hero.webp"
+  },
+  {
+   "id": "challenger-mezzotint",
+   "kind": "challenger",
+   "catalogId": "ink-pigment-printmaking-mezzotint-velvet-night",
+   "label": "Mezzotint plate",
+   "verdict": "declined",
+   "lineage": "mezzotint printmaking",
+   "thesis": "Images emerge by burnishing darkness away.",
+   "palette": [
+    "#0D0D0F",
+    "#3A3A40",
+    "#E8E4DA"
+   ],
+   "materials": [
+    "velvet black ground",
+    "burnished highlights"
+   ],
+   "viewport": "A black plate where the clean yarn is burnished out of the dark.",
+   "case": "Fuses poorly: a velvet-black page fights the clean corporate brief and repeats Concept B’s dark bands.",
+   "kept": "Show each stage by what it removes.",
+   "risk": "Heavy and dark where the brief asks for clean.",
+   "hero": "https://impeccable.style/worlds/cards/ink-pigment-printmaking-mezzotint-velvet-night-hero.webp"
+  },
+  {
+   "id": "challenger-pattern",
+   "kind": "challenger",
+   "catalogId": "fashion-folded-worlds-sewing-pattern-envelope",
+   "label": "Sewing pattern envelope",
+   "verdict": "declined",
+   "lineage": "home sewing pattern envelopes and tissue",
+   "thesis": "The site as a pattern: lettered views, cutting lines and yardage tables.",
+   "palette": [
+    "#F3E9D2",
+    "#E2574C",
+    "#2E3A59",
+    "#9AA5B1"
+   ],
+   "materials": [
+    "pattern tissue",
+    "dashed cutting lines"
+   ],
+   "viewport": "An envelope front with lettered fabric views and a yardage table.",
+   "case": "Fuses poorly: home sewing is the consumer end of the chain; mill buyers buy yarn by specification.",
+   "kept": "Lettered callouts keyed to the text.",
+   "risk": "Says garment, not yarn.",
+   "hero": "https://impeccable.style/worlds/cards/fashion-folded-worlds-sewing-pattern-envelope-hero.webp"
+  },
+  {
+   "id": "challenger-daylight",
+   "kind": "challenger",
+   "catalogId": "architecture-inhabitable-space-daylight-section",
+   "label": "Daylight section",
+   "verdict": "declined",
+   "lineage": "architectural daylight sections",
+   "thesis": "One moving edge of light organises the page.",
+   "palette": [
+    "#F2EDE4",
+    "#D9A441",
+    "#5B6670"
+   ],
+   "materials": [
+    "limewash",
+    "cast light"
+   ],
+   "viewport": "A building section with a beam crossing the rooms.",
+   "case": "Fuses poorly: a light study says nothing a yarn buyer recognises.",
+   "kept": "One running head travels with the reader.",
+   "risk": "Beautiful but about buildings, not cotton.",
+   "hero": "https://impeccable.style/worlds/cards/architecture-inhabitable-space-daylight-section-hero.webp"
+  },
+  {
+   "id": "challenger-phosphor",
+   "kind": "challenger",
+   "catalogId": "signals-instruments-phosphor-terminal-midnight",
+   "label": "Phosphor terminal",
+   "verdict": "declined",
+   "lineage": "green-phosphor terminals",
+   "thesis": "The site as a live transcript on glass.",
+   "palette": [
+    "#0A0F0A",
+    "#33FF66",
+    "#1E3B22"
+   ],
+   "materials": [
+    "scanline glow",
+    "monospaced type"
+   ],
+   "viewport": "A terminal prompt asking what you are making.",
+   "case": "Fuses poorly: a dark console reads as software, not as a cotton yarn brand.",
+   "kept": "The enquiry writes a running summary.",
+   "risk": "Off-brand for Veola’s colours and voice.",
+   "hero": "https://impeccable.style/worlds/cards/signals-instruments-phosphor-terminal-midnight-hero.webp"
+  },
+  {
+   "id": "challenger-hypercard",
+   "kind": "challenger",
+   "catalogId": "medium-native-hypercard-stack-shoebox",
+   "label": "HyperCard stack",
+   "verdict": "declined",
+   "lineage": "1-bit HyperCard stacks",
+   "thesis": "Every page a card you can link to and flip.",
+   "palette": [
+    "#FFFFFF",
+    "#000000",
+    "#808080"
+   ],
+   "materials": [
+    "one-bit dither",
+    "card chrome"
+   ],
+   "viewport": "A stack of black-and-white cards with painted buttons.",
+   "case": "Fuses poorly: one-bit nostalgia cannot carry photographs of real mills.",
+   "kept": "Every note and figure has its own link.",
+   "risk": "Retro novelty, no photography.",
+   "hero": "https://impeccable.style/worlds/cards/medium-native-hypercard-stack-shoebox-hero.webp"
+  }
+ ],
+ "reroll": {
+  "registers": [
+   "safer",
+   "bolder"
+  ]
+ },
+ "steer": true,
+ "canon": true,
+ "canonCard": {
+  "kind": "canon",
+  "label": "The category standard",
+  "thesis": "What yarn and fibre brands ship, executed impeccably.",
+  "palette": [
+   "#FFFFFF",
+   "#1F2A44",
+   "#0B6E6C"
+  ],
+  "materials": [
+   "full-bleed mill photography",
+   "feature cards"
+  ],
+  "viewport": "Mill photo hero with headline and two buttons, three feature blocks beneath.",
+  "risk": "Indistinguishable from the competition by design, and close to Concept B’s photographic hero.",
+  "html": ".impeccable/sketches/canon.html"
+ },
+ "buildPath": {
+  "value": "code"
+ }
+}
